@@ -16,7 +16,7 @@ An interactive Power BI dashboard that tracks sales and trade marketing performa
 |---|
 | ![Dashboard](Dashboard%20look.png) |
 
-**Demo video:** [Link video demo]  
+**Demo video:** [_]  
 **PDF export:** [https://drive.google.com/file/d/1GB76TC5o943TeLC4yyw-9n4bimletK3K/view?usp=sharing]
 
 ---
